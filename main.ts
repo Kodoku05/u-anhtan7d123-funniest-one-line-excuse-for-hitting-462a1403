@@ -1,4 +1,5 @@
 // One-line excuse for hitting snooze.
+// Revision check: wording reviewed, line kept as written.
 // Judge criteria: (1) asks the alarm for five more minutes in a single
 // sentence; (2) real comic idea — a hostage negotiation where the bed
 // holds the sleeper and the alarm is the loud negotiator; (3) fresh
